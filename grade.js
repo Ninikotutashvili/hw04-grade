@@ -3,23 +3,23 @@
 const score = 87;
 let grade;
 
-//ქულის მიხედვით შეფასების განსაზღვრა
+// ქულის მიხედვით შეფასების განსაზღვრა
 if (score >= 91) {
   grade = "A";
 } else if (score >= 81) {
   grade = "B";
 } else if (score >= 71) {
   grade = "C";
-} else if (score >= 61) {
+} else if (score >= 51) {
   grade = "D";
 } else {
   grade = "F";
 }
 
-// ვამოწმებთ, ჩააბარა თუ არა სტუდენტმა
+// ჩააბარა თუ არა სტუდენტმა
 const status = score >= 51 ? "passed" : "not passed";
 
-// შეფასების მიხედვით შეტყობინების დაბეჭდვა
+// მოკლე შეტყობინება შეფასების მიხედვით
 switch (grade) {
   case "A":
     console.log("Excellent!");
@@ -48,11 +48,3 @@ switch (grade) {
 // საბოლოო შედეგების დაბეჭდვა
 console.log("Grade:", grade);
 console.log("Status:", status);
-
-console.table([
-  { score: 0, expected: "F", result: "F - not passed" },
-  { score: 50, expected: "F", result: "F - not passed" },
-  { score: 51, expected: "F", result: "F - passed" },
-  { score: 91, expected: "A", result: "A - passed" },
-  { score: 100, expected: "A", result: "A - passed" }
-]);
