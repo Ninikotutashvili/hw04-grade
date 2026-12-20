@@ -1,10 +1,6 @@
 
 // grade.js - grade for a score from 0 to 100
-
-// სტუდენტის ქულა
 const score = 87;
-
-// შეფასების შესანახი ცვლადი
 let grade;
 
 // ქულის მიხედვით შეფასების განსაზღვრა
@@ -52,4 +48,3 @@ switch (grade) {
 // საბოლოო შედეგების დაბეჭდვა
 console.log("Grade:", grade);
 console.log("Status:", status);
-
